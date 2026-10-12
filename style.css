@@ -137,7 +137,8 @@ img {
 }
 
 img.fullscreen,
-.diptych img.fullscreen {
+.diptych img.fullscreen,
+.triptych img.fullscreen {
     position: fixed;
     inset: 0;
     width: 100vw;
@@ -155,14 +156,14 @@ figcaption {
     text-align: right;
 }
 
-.diptych {
+.diptych, .triptych {
     display: flex;
     align-items: flex-start;
     gap: 10px;
     margin-bottom: 10px;
 }
 
-.diptych img {
+.diptych img, .triptych img {
     width: auto;
     height: auto;
     display: block;
@@ -180,5 +181,10 @@ figcaption {
 
 .diptych .portrait33 {
     width: calc((100% - 10px) * 4 / 13);
+    aspect-ratio: 2 / 3;
+}
+
+.triptych .portrait33 {
+    width: calc((100% - 20px) / 3);
     aspect-ratio: 2 / 3;
 }
